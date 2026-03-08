@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { BackgroundComponent } from './shared/components/background/background';
+import { CardComponent } from './shared/components/card/card';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [BackgroundComponent, CardComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
